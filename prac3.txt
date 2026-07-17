@@ -1,0 +1,33 @@
+JavaScript
+⦁What is javascript?
+a)it is a programming language for web,form validation,sliders,responsive header etc...
+⦁Web development?
+
+a)Front end:
+front end designing-html,bootstrap,mediaquery,tailwind
+front end coding-javascript,recat,angular
+b)Back end:
+
+⦁How we can implement js...?
+a)Internal=
+<script></script>
+we use in head,body,after body,
+b)External=
+create separate file of js with extension.js link with html the help of <script>
+
+⦁How can we print output
+
+What is variable?
+variable is the place that holds the value
+variable is location in memory where the value is located
+
+what we can do with variable...?
+declare
+value assigning
+redeclre
+reassing value
+
+who can we create the variable..?
+var
+let
+const
